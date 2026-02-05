@@ -1,0 +1,4 @@
+github.com/restic/chunker v0.4.0 h1:YUPYCUn70MYP7VO4yllypp2SjmsRhRJaad3xKu1QFRw=
+github.com/restic/chunker v0.4.0/go.mod h1:z0cH2BejpW636LXw0R/BGyv+Ey8+m9QGiOanDHItzyw=
+github.com/tortxof/z85 v0.1.0 h1:P/21St9jkqlrO0klA4GZnbLeHwvA1mC7OKdszhuYZf4=
+github.com/tortxof/z85 v0.1.0/go.mod h1:6VJb+c8rq0eEi1MPsy81lgUhF70mX+ce8MDD5/8OSiA=
